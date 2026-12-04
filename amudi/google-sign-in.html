@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com https://apis.google.com; connect-src https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://amudi-74641.firebaseapp.com; frame-src https://amudi-74641.firebaseapp.com https://accounts.google.com; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Sign in to Amudi with Google</title>
+  <link rel="stylesheet" href="google-sign-in.css">
+  <script type="module" src="google-sign-in.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Sign in to Amudi</h1>
+    <p>This window connects your Google account to the Amudi file you opened. Your Amudi file stays open.</p>
+    <p id="status" role="status">Preparing secure sign-in…</p>
+    <button id="continue" type="button" disabled>Continue with Google</button>
+    <p><a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> · <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms of Service</a></p>
+  </main>
+</body>
+</html>
